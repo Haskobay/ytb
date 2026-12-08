@@ -1,12 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <media>
 	<media>
-		<title>Ulusal Kanal TV ᴴᴰ Canlı Yayın İzle #CANLI</title>
-		<thumb>https://i.ytimg.com/vi/Gcxkjxhbhk8/hqdefault.jpg</thumb>
-		<type>youtube</type>
-		<src>Gcxkjxhbhk8</src>
-	</media>
-	<media>
 		<title>CNN TÜRK - 🔴 Canlı Yayın ᴴᴰ - Canlı TV izle | HABER</title>
 		<thumb>https://i.ytimg.com/vi/6N8_r2uwLEc/hqdefault.jpg</thumb>
 		<type>youtube</type>
@@ -109,7 +103,13 @@
 		<src>VGXOgMifvpk</src>
 	</media>
 	<media>
-		<title>2027 Emekli Zammı ve Asgari Ücret Ne Kadar Olacak? İşte Zam Senaryoları! 🔴 Canlı Yayın | A Haber</title>
+		<title>Bekir Bozdağ Hayatını Kaybetti 🔴 #Canlı Yayın ᴴᴰ - Canlı TV İzle | A Haber</title>
+		<thumb>https://i.ytimg.com/vi/7y80nBOOL5U/hqdefault.jpg</thumb>
+		<type>youtube</type>
+		<src>7y80nBOOL5U</src>
+	</media>
+	<media>
+		<title>A Haber Canlı Yayın | Sıcak Gelişmeler ve Son Dakika Haberleri! 7/24 | 🔴Canlı TV İzle #haber #canlı</title>
 		<thumb>https://i.ytimg.com/vi/uR21xYDZmmA/hqdefault.jpg</thumb>
 		<type>youtube</type>
 		<src>uR21xYDZmmA</src>
@@ -146,8 +146,8 @@
 	</media>
 	<media>
 		<title>#CANLI I KRT CANLI YAYINI | Türkiye ve Dünyadan Son Dakika Gelişmeleri</title>
-		<thumb>https://i.ytimg.com/vi/yRBufi6xue8/hqdefault.jpg</thumb>
+		<thumb>https://i.ytimg.com/vi/JPtAM-KCNck/hqdefault.jpg</thumb>
 		<type>youtube</type>
-		<src>yRBufi6xue8</src>
+		<src>JPtAM-KCNck</src>
 	</media>
 </media>
